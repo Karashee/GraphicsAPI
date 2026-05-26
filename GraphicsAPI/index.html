@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Particle Painter - Graphics Pipeline Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Particle Painter</h1>
+            <p class="subtitle">An interactive demonstration of the graphics rendering pipeline</p>
+        </header>
+
+        <main>
+            <div class="canvas-wrapper">
+                <canvas id="canvas" width="800" height="600"></canvas>
+            </div>
+
+            <div class="controls">
+                <button id="clearBtn" class="btn btn-primary">Clear Canvas</button>
+                <div class="instructions">
+                    <h3>Instructions</h3>
+                    <ul>
+                        <li>Click and drag your mouse across the canvas to paint with particles</li>
+                        <li>Move horizontally to change colors</li>
+                        <li>Watch as particles follow physics-based movement</li>
+                        <li>Click "Clear Canvas" to start fresh</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="pipeline-info">
+                <h3>Graphics Pipeline Stages</h3>
+                <div class="stages">
+                    <div class="stage">
+                        <h4>Application Stage</h4>
+                        <p>Handles user input, creates particles, and updates game state</p>
+                    </div>
+                    <div class="stage">
+                        <h4>Geometry Stage</h4>
+                        <p>Calculates positions, applies physics, and transforms coordinates</p>
+                    </div>
+                    <div class="stage">
+                        <h4>Rasterization Stage</h4>
+                        <p>Draws pixels to the canvas using Canvas API methods</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
